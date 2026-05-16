@@ -1,0 +1,18 @@
+# Sample formulas for batch evaluation.
+# Lines starting with '#' are treated as comments.
+# Run with:  python main.py --file formulas.txt
+
+# --- Classical laws (all tautologies) ---
+P | ~P
+~(P & ~P)
+~~P <-> P
+(P -> Q) <-> (~Q -> ~P)
+~(P & Q) <-> (~P | ~Q)
+
+# --- Classical fallacies (contingencies) ---
+((P -> Q) & Q) -> P
+((P -> Q) & ~P) -> ~Q
+
+# --- Contradictions ---
+P & ~P
+P <-> ~P
